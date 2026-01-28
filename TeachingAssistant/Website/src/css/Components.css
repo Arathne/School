@@ -1,0 +1,133 @@
+/* INDEX:
+ *   Navigation Bar
+ *   Slick React
+ *   Terminal
+ *   Screen Resize
+*/
+
+
+/* Navigation Bar */
+.nav-root {
+  width: 100%;
+  margin: auto;
+  display: block;
+}
+
+.nav-slider {
+  text-align: center;
+  margin: auto;
+  width: 95%;
+  white-space: nowrap;
+  scroll-behavior: smooth;
+}
+
+.cube-title {
+  display: none;
+  width: 100%;
+  position: absolute;
+  padding: 0 10px 0 10px;
+  top: 10px;
+  left: 0;
+  margin: 0;
+  font-size: 20px;
+  z-index: 200;
+}
+
+
+.front {
+  z-index: 100;
+}
+
+
+.fixed {
+  position: fixed;
+  background-color: black;
+}
+
+
+/* Slick React */
+.slick-next {
+  right: 0;
+}
+
+.slick-prev {
+  left: 0;
+}
+
+.slick-arrow {
+  z-index: 1;
+}
+
+
+/* Terminal */
+.terminal {
+  position: fixed;
+  right: 4vw;
+  width: 32%;
+  height: 60vh;
+  text-align: left;
+}
+
+.terminal-output {
+  scrollbar-width: none;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  min-height: 50px;
+}
+
+.terminal-output div  {
+  overflow: auto;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.terminal h2 {
+  white-space: pre;
+
+}
+
+/* Log-In */
+.log-in-field {
+  text-align: center;
+  width: 100%;
+  margin: 0;
+}
+
+
+
+
+
+/* Screen Resize */
+/* 4 Cubes */
+@media only screen and (max-width: 1500px) {
+
+}
+
+/* 3 Cubes */
+@media only screen and (max-width: 1200px) {
+  .terminal {
+    display: none;
+  }
+  .app-content-page {
+    width: 100%;
+  }
+}
+
+/* 2 Cubes */
+@media only screen and (max-width: 900px) {
+  .student-middle {
+    display: none;
+  }
+}
+
+/* 1 Cube */
+@media only screen and (max-width: 600px) {
+  .student-left, .text-field-div h3 {
+    display: none;
+  }
+  .text-field-div .text-field {
+    width: 80%;
+  }
+}
